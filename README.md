@@ -1,4 +1,4 @@
-# TODOLIST: 
+# TODOLIST:
             - page sanctuaire: il faut rajouter quelque petites informations: 1° chacun doit venir avec ses draps
             DONE
             - il faut réhabiliter le composant des posts de blog en bas de chaque page
